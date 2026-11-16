@@ -1,0 +1,21 @@
+{
+  "name": "vamo-mvp",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "api": "node --env-file=.env backend/server.js",
+    "dev": "vite --host 127.0.0.1 --port 5173 --strictPort",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.14.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "vite": "^6.3.0"
+  }
+}

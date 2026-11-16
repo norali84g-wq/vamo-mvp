@@ -1,0 +1,37 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 1rem/1.5 "Segoe UI", system-ui, sans-serif; color: #182c37; background: #f0f5f6; }
+.contenedor { width: min(1120px, calc(100% - 32px)); margin-inline: auto; }
+.marca { background: #123743; color: white; padding: 22px 0; }
+.marca p, .perfil p { margin: 0; overflow-wrap: anywhere; }
+h1, h2, h3 { line-height: 1.2; margin: 0 0 .5rem; overflow-wrap: anywhere; }
+h1 { letter-spacing: .04em; }
+h2 { font-size: 1.35rem; }
+h3 { font-size: 1.1rem; }
+main { padding: 22px 0 36px; }
+.panel { background: white; border: 1px solid #cddcde; border-radius: 14px; padding: 20px; }
+.acceso { max-width: 440px; margin-inline: auto; }
+.acceso > button { margin-top: 14px; }
+.perfil, .encabezado-punto { display: flex; justify-content: space-between; align-items: start; flex-wrap: wrap; gap: 8px 16px; }
+.perfil { margin-bottom: 16px; align-items: center; }
+.tablero { display: grid; grid-template-columns: minmax(245px, 1fr) minmax(0, 2fr); gap: 16px; align-items: start; }
+form, .tarjetas { display: grid; gap: 12px; }
+form { margin-top: 14px; }
+label { display: grid; gap: 5px; font-weight: 600; min-width: 0; }
+input, select, button { font: inherit; border-radius: 8px; padding: 8px 11px; min-height: 44px; }
+input, select { width: 100%; background: white; border: 1px solid #71838a; color: inherit; }
+button { border: 1px solid #125548; background: #125548; color: white; font-weight: 600; cursor: pointer; }
+button.secundario { color: #125548; background: white; }
+button:disabled { opacity: .6; cursor: wait; }
+:focus-visible { outline: 3px solid #1760aa; outline-offset: 2px; }
+.filtros { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.tarjetas { list-style: none; padding: 0; margin: 16px 0 0; }
+.tarjetas li { border: 1px solid #d7e1e5; padding: 14px; border-radius: 10px; overflow-wrap: anywhere; }
+.tarjetas p { margin: 4px 0; }
+.tarjetas button { margin-top: 6px; }
+.estado { align-self: start; border-radius: 6px; padding: 2px 8px; font-weight: 600; background: #fff0cf; color: #624010; }
+.estado.validado { background: #e3f3ec; color: #124f3e; }
+.nota { color: #455c67; font-size: .94rem; }
+.error { color: #9a2424; }
+@media (max-width: 690px) { .tablero { grid-template-columns: 1fr; } }
+@media (max-width: 390px) { .filtros { grid-template-columns: 1fr; } }
+
